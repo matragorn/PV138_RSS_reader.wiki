@@ -27,6 +27,14 @@ Trieda Article (implementuje IArticle) je reprezentáciou jedného článku
 Trieda Category je implementáciou užívateľom spravovaných kategórií
 
 **Atribúty:**
-+ **ID** identifikátor, hodnota _null_ pokiaľ nie je kategória uložená
++ **ID** Identifikátor, hodnota _null_ pokiaľ nie je kategória uložená
 + **Name** Názov kategórie
 + **Feeds** Zoznam kanálov v kategótií
+
+***
+
+### FEED MANAGER
+Trieda FeedManager zapúzdruje hlavnú logiku programu. Vytvorenie inštancie triedy s konkrétnym úložiskom. Poskytuje funkcionalitu pre prihlásenie nového odberu, zrušenie odberu. Dostupné sú metódy pre aktualizáciu jedného/všetkých kanálov. Je implementovaná funkcionalita pre jednotlivé články. Nastavenie článku hodnotu prečítané/neprečítané obľúbené/nenastavené a metódy pre návrat všetkých obľúbených, neprečítaných článkov, alebo článkov patriacemu jednému konkrétnemu odberu. V tejto triede sú metódy pre správu kategórií, a pre pridanie kanálu do nejakej z nich.
+
+**Atribúty**
++ **Feeds** Zoznam všetkých prihlásených kanálov.
