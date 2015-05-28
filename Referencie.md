@@ -3,3 +3,6 @@
 - Návrh GUI:     [Balsamiq Mockups](https://balsamiq.com/products/mockups/)
 - Use Case:      [Visual Paradigm](http://www.visual-paradigm.com/)
 - Class diagram: [NClass](http://nclass.sourceforge.net/)
+- RSS XSD:  XML Schema for RSS v2.0  
+Copyright (C) 2003-2008  Jorgen Thelin  
+Ms-PL licencia: http://www.microsoft.com/en-us/openness/licenses.aspx#MPL
