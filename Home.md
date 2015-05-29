@@ -1,5 +1,5 @@
 ### RSS & Atom READER
-Vitajte na wiki stránke RSS/Atom čítačky. Aplikácia vzniká ako projekt do predmetu PB138. Návrh a prípady užitia možno nájsť na [tejto](https://github.com/matragorn/PV138_RSS_reader/wiki/N%C3%A1vrh) stránke.
+Vitajte na wiki stránke RSS/Atom čítačky. Aplikácia vzniká ako projekt do predmetu PB138. Návrh a prípady užitia možno nájsť na [tejto](https://github.com/matragorn/PV138_RSS_reader/wiki/N%C3%A1vrh) stránke. Dokumentácia je spracovaná v zdrojových kódoch, krátky opis a funkcionalitu dôležitých tried možno nájsť v [špecifikácií](https://github.com/matragorn/PV138_RSS_reader/wiki/%C5%A0pecifik%C3%A1cia).
 
 ***
 
