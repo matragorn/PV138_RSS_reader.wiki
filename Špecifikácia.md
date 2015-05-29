@@ -46,3 +46,8 @@ Trieda FeedReader má za úlohu spracovať XML dokument vhodným parsrom (RssPar
 
 **Atribúty:**
 + **Parsers** Zoznam všetkých parsrov, nastavené v konštruktore.
+
+***
+
+### IPARSER
+Triedy RssParser a AtomParser (implementujú IParser) sú triedami pre validáciu (XSD) XML dokumentu, ktorý reprezentuje jeden kanál. Zahŕňajú metódy pre vytvorenie objektu Feed a pre získanie článkov z daného feedu.
