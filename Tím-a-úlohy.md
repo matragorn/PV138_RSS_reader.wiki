@@ -2,7 +2,7 @@
 
 - **Bc. Michael Rádl** 
     - GUI a implementácia logiky
-    - záverečná zpráva ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/zprava_Michael))
+    - záverečná zpráva ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/zprava_Michael.xml))
 - **Jakub Matuška** 
     - Backend (logika programu, návrh štruktúry, databáza v XML), pomoc s GUI
     - záverečná správa ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/Jakub_sprava.xml))
