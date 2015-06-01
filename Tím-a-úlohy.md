@@ -5,7 +5,7 @@
     - záverečná správa
 - **Jakub Matuška** 
     - Backend (logika programu, návrh štruktúry, databáza v XML), pomoc s GUI
-    - záverečná správa
+    - záverečná správa ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/Jakub_sprava.xml))
 - **Jiří Vrbka** 
     - unit testy
     - záverečná správa
