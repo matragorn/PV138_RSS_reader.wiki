@@ -1,6 +1,14 @@
 ### Zloženie tímu
-// tu si dopíše každý, čo robil, nech je to pokope, nižšie som napísal, čo som vytušil z FB
-- **Bc. Michael Rádl** - GUI a implementácia logiky
-- **Jakub Matuška** - Backend (logika programu, návrh štruktúry, databáza v XML), pomoc s GUI
-- **Jiří Vrbka** - unit testy
-- **Lukáš Findura** - návrhové diagramy, wiki a web stránka
+
+- **Bc. Michael Rádl** 
+    - GUI a implementácia logiky
+    - záverečná správa
+- **Jakub Matuška** 
+    - Backend (logika programu, návrh štruktúry, databáza v XML), pomoc s GUI
+    - záverečná správa
+- **Jiří Vrbka** 
+    - unit testy
+    - záverečná správa
+- **Lukáš Findura** 
+    - návrhové diagramy, wiki a web stránka
+    - záverečná správa ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/Lukas_sprava.xml))
