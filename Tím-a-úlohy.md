@@ -8,7 +8,7 @@
     - záverečná správa ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/Jakub_sprava.xml))
 - **Jiří Vrbka** 
     - unit testy
-    - záverečná správa
+    - záverečná správa ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/Jirka_zprava.xml))
 - **Lukáš Findura** 
     - návrhové diagramy, wiki a web stránka
     - záverečná správa ([link](https://github.com/matragorn/PV138_RSS_reader/blob/master/Wiki/Lukas_sprava.xml))
